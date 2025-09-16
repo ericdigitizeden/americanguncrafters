@@ -24,47 +24,112 @@
                <div class="sc_section">
                   <div class="content_wrap">
                      <div class="sc_section_inner">
-                        <div class="woocommerce columns-3 awards">
+                        <div class="woocommerce columns-4 awards">
                            <h2 class="sc_section_title sc_item_title" style="color: #000">Accessories</h2>
-                           <ul class="products dogs">
-                              <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-1.jpg" title="award">
-                                    <img src="images/image-1.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/Depositphotos_22904186_original.jpg" title="award">
-                                    <img src="images/Depositphotos_22904186_original.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-9.jpg" title="award">
-                                    <img src="images/image-9.jpg" alt="" title="Product"/> </a>
-                              </li>
-                              <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-1.jpg" title="award">
-                                    <img src="images/image-1.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/Depositphotos_22904186_original.jpg" title="award">
-                                    <img src="images/Depositphotos_22904186_original.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-9.jpg" title="award">
-                                    <img src="images/image-9.jpg" alt="" title="Product"/> </a>
-                              </li>
-                              <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-1.jpg" title="award">
-                                    <img src="images/image-1.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/Depositphotos_22904186_original.jpg" title="award">
-                                    <img src="images/Depositphotos_22904186_original.jpg" alt="" title="Product"/> </a>
-                              </li>
-                             <li class="product">
-                                 <a class="hover_icon hover_icon_view" href="images/image-9.jpg" title="award">
-                                    <img src="images/image-9.jpg" alt="" title="Product"/> </a>
-                              </li>
-                              
-                           </ul>
+                           <div class="woocommerce columns-4">
+                              <ul class="products">
+                                 <li class="product">
+                                    <div class="post_item_wrap">
+                                       <div class="post_featured">
+                                          <div class="post_thumb">
+                                             <a href="javascript:"><img src="images/accessories/1-GuideGearholster.webp" alt="" title="Product"/>
+                                             </a>
+                                          </div>
+                                       </div>
+                                       <br>
+                                       <div class="post_content">
+                                          <div class="guntitle">Guide Gear Holster</div>
+                                          <h2 class="woocommerce-loop-product__title">Guide Gear right-hand Crossdraw holster with thumb-break.
+                                          For S&W Shield.
+                                          Used, in good condition</h2>
+                                          <span class="price">
+                                                         <span class="woocommerce-Price-amount amount">
+                                                             <span
+                                                                     class="woocommerce-Price-currencySymbol">$</span>75.00
+                                                         </span>
+                                                     </span>
+                                          <a href="javascript:" class="button product_type_simple add_to_cart_button">Call
+                                                                                                                      to
+                                                                                                                      buy</a>
+                                       </div>
+                                    </div>
+                                 </li>
+                                 <li class="product">
+                                    <div class="post_item_wrap">
+                                       <div class="post_featured">
+                                          <div class="post_thumb">
+                                             <a href="javascript:"><img src="images/accessories/2-Triggerlock.webp" alt=""
+                                                                        title="Product"/> </a>
+                                          </div>
+                                       </div>
+                                       <br>
+                                       <div class="post_content">
+                                          <div class="guntitle">Trigger Lock</div>
+                                          <h2 class="woocommerce-loop-product__title">Trigger gun lock. Fits most firearm triggers. One key.
+                                          Used in good working condition</h2>
+                                          <span class="price">
+                                                                              <span class="woocommerce-Price-amount amount">
+                                                                                  <span class="woocommerce-Price-currencySymbol">$</span>5.00
+                                                                              </span>
+                                                                          </span>
+                                          <a href="javascript:" class="button product_type_simple add_to_cart_button">Call
+                                                                                                                      to
+                                                                                                                      buy</a>
+                                       </div>
+                                    </div>
+                                 </li>
+                                 <li class="product">
+                                    <div class="post_item_wrap">
+                                       <div class="post_featured">
+                                          <div class="post_thumb">
+                                             <a href="javascript:"><img src="images/accessories/3-Bersa-380mags.webp" alt=""
+                                                                        title="Product"/> </a>
+                                          </div>
+                                       </div>
+                                       <br>
+                                       <div class="post_content">
+                                          <div class="guntitle">Bersa 380 Mags</div>
+                                          <h2 class="woocommerce-loop-product__title">Bersa .380 pistol magazines. 10-rounds.
+                                          Good, used condition. Have 2. $15 each or 2 for $25</h2>
+                                          <span class="price">
+                                                                                                <span class="woocommerce-Price-amount amount">
+                                                                                                    <span
+                                                                                                            class="woocommerce-Price-currencySymbol">$</span>15.00 to $25.00
+                                                                                                </span>
+                                                                                            </span>
+                                          <a href="javascript:" class="button product_type_simple add_to_cart_button">Call
+                                                                                                                      to
+                                                                                                                      buy</a>
+                                       </div>
+                                    </div>
+                                 </li>
+                                 <li class="product">
+                                    <div class="post_item_wrap">
+                                       <div class="post_featured">
+                                          <div class="post_thumb">
+                                             <a href="javascript:"><img src="images/accessories/4-SWShieldmag.webp" alt="" title="Product"/>
+                                             </a>
+                                          </div>
+                                       </div>
+                                       <br>
+                                       <div class="post_content">
+                                          <div class="guntitle">SW Shield Mag</div>
+                                          <h2 class="woocommerce-loop-product__title">S&W Factory 8-round magazine for 9mm Shield.
+                                          Used - Excellent condition</h2>
+                                          <span class="price">
+                                                                                                <span class="woocommerce-Price-amount amount">
+                                                                                                    <span
+                                                                                                            class="woocommerce-Price-currencySymbol">$</span>20.00
+                                                                                                </span>
+                                                                                            </span>
+                                          <a href="javascript:" class="button product_type_simple add_to_cart_button">Call
+                                                                                                                      to
+                                                                                                                      buy</a>
+                                       </div>
+                                    </div>
+                                 </li>
+                              </ul>
+                           </div>
                         </div>
                      </div>
                   </div>
